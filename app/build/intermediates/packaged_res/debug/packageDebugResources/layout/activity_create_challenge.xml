@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Title -->
+    <EditText
+        android:id="@+id/etTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Challenge title" />
+
+    <!-- Description -->
+    <EditText
+        android:id="@+id/etDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Describe the challenge" />
+
+    <!-- Instructions -->
+    <TextView
+        android:id="@+id/tvInstructions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Long-press on the map to add checkpoints. Add at least one checkpoint before saving."
+        android:textSize="12sp"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp" />
+
+    <!-- Map -->
+    <fragment
+        android:id="@+id/map_fragment_create"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Banner photo -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Banner photo"
+        android:textStyle="bold"
+        android:paddingTop="6dp" />
+
+    <ImageView
+        android:id="@+id/ivBannerPreview"
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:adjustViewBounds="true"
+        android:scaleType="centerCrop"
+        android:background="#22000000"
+        android:padding="4dp"
+        android:clickable="true"
+        android:focusable="true"
+        android:contentDescription="Tap to select a banner image" />
+
+    <!-- Intro video -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Intro video"
+        android:textStyle="bold"
+        android:paddingTop="6dp" />
+
+    <!-- Tap text to choose; player below shows preview -->
+    <TextView
+        android:id="@+id/tvVideoStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tap here to record or select an intro video"
+        android:padding="8dp"
+        android:background="#22000000"
+        android:clickable="true"
+        android:focusable="true" />
+
+    <!-- Container so MediaController anchors to this area, YouTube-style -->
+    <FrameLayout
+        android:id="@+id/videoPreviewContainer"
+        android:layout_width="match_parent"
+        android:layout_height="160dp"
+        android:background="#22000000"
+        android:visibility="gone">
+
+        <VideoView
+            android:id="@+id/videoPreview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+    </FrameLayout>
+
+
+    <!-- Bottom row: Cancel + Save -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="Cancel" />
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="Save Challenge" />
+    </LinearLayout>
+
+</LinearLayout>

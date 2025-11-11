@@ -1,0 +1,45 @@
+com.example.trailquest.app-lifecycle-viewmodel-savedstate-2.6.2-0 C:\Users\peter\.gradle\caches\8.13\transforms\0179ee18b5896db487ad0fa15e1e077f\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+com.example.trailquest.app-lifecycle-runtime-2.6.2-1 C:\Users\peter\.gradle\caches\8.13\transforms\055d29ef1a59b8867c89f0efe3fcfa95\transformed\lifecycle-runtime-2.6.2\res
+com.example.trailquest.app-coordinatorlayout-1.1.0-2 C:\Users\peter\.gradle\caches\8.13\transforms\09d64c552393b9c65e8300b7ad3641d2\transformed\coordinatorlayout-1.1.0\res
+com.example.trailquest.app-appcompat-1.7.0-3 C:\Users\peter\.gradle\caches\8.13\transforms\0cddf05f8d52b5722395e1ba8b0caeb7\transformed\appcompat-1.7.0\res
+com.example.trailquest.app-fragment-1.5.4-4 C:\Users\peter\.gradle\caches\8.13\transforms\0dc81c696da34bd1e02090a041ddec0c\transformed\fragment-1.5.4\res
+com.example.trailquest.app-startup-runtime-1.1.1-5 C:\Users\peter\.gradle\caches\8.13\transforms\0f4a3206c8b3d30123f317a34e2bbe05\transformed\startup-runtime-1.1.1\res
+com.example.trailquest.app-drawerlayout-1.1.1-6 C:\Users\peter\.gradle\caches\8.13\transforms\13a1197a764aab805b4b6249c04726b5\transformed\drawerlayout-1.1.1\res
+com.example.trailquest.app-lifecycle-livedata-2.6.2-7 C:\Users\peter\.gradle\caches\8.13\transforms\1c9140c06697ea0380513d246e98a544\transformed\lifecycle-livedata-2.6.2\res
+com.example.trailquest.app-recyclerview-1.3.0-8 C:\Users\peter\.gradle\caches\8.13\transforms\2ebd229be4ceefd7aff976235b93c408\transformed\recyclerview-1.3.0\res
+com.example.trailquest.app-lifecycle-viewmodel-2.6.2-9 C:\Users\peter\.gradle\caches\8.13\transforms\314c1668ffeb2ffbb0ff73e5e710317b\transformed\lifecycle-viewmodel-2.6.2\res
+com.example.trailquest.app-transition-1.5.0-10 C:\Users\peter\.gradle\caches\8.13\transforms\4926f36ac890308c5e4362ea25f726c8\transformed\transition-1.5.0\res
+com.example.trailquest.app-media3-ui-1.4.1-11 C:\Users\peter\.gradle\caches\8.13\transforms\5820861a0815afce6d2d67c8d7bbf318\transformed\media3-ui-1.4.1\res
+com.example.trailquest.app-customview-poolingcontainer-1.0.0-12 C:\Users\peter\.gradle\caches\8.13\transforms\58a66e1219b5a9273b15215b6b6c64d4\transformed\customview-poolingcontainer-1.0.0\res
+com.example.trailquest.app-viewpager2-1.0.0-13 C:\Users\peter\.gradle\caches\8.13\transforms\5f069a606470071ec1c00f9d68a9c13d\transformed\viewpager2-1.0.0\res
+com.example.trailquest.app-annotation-experimental-1.4.0-14 C:\Users\peter\.gradle\caches\8.13\transforms\6ae72f849efa34479bae2e4db69debcd\transformed\annotation-experimental-1.4.0\res
+com.example.trailquest.app-core-ktx-1.13.1-15 C:\Users\peter\.gradle\caches\8.13\transforms\6ea144171709cf000579836b1bb4166e\transformed\core-ktx-1.13.1\res
+com.example.trailquest.app-media-1.7.0-16 C:\Users\peter\.gradle\caches\8.13\transforms\7496d80defc3e48241bcc777285f3d8e\transformed\media-1.7.0\res
+com.example.trailquest.app-media3-exoplayer-1.4.1-17 C:\Users\peter\.gradle\caches\8.13\transforms\829db08886a83e34442f3e0d88aa74a7\transformed\media3-exoplayer-1.4.1\res
+com.example.trailquest.app-lifecycle-runtime-ktx-2.6.2-18 C:\Users\peter\.gradle\caches\8.13\transforms\830c84a30dc353493ea510faf6f3a258\transformed\lifecycle-runtime-ktx-2.6.2\res
+com.example.trailquest.app-appcompat-resources-1.7.0-19 C:\Users\peter\.gradle\caches\8.13\transforms\94686aa9bf63a7b5f810a95d9e32dbf5\transformed\appcompat-resources-1.7.0\res
+com.example.trailquest.app-lifecycle-process-2.6.2-20 C:\Users\peter\.gradle\caches\8.13\transforms\97c60cd533bbb8640460b01a410c2c49\transformed\lifecycle-process-2.6.2\res
+com.example.trailquest.app-emoji2-views-helper-1.3.0-21 C:\Users\peter\.gradle\caches\8.13\transforms\9bfcb6a34feb8e809135085ee9d607c0\transformed\emoji2-views-helper-1.3.0\res
+com.example.trailquest.app-play-services-maps-19.0.0-22 C:\Users\peter\.gradle\caches\8.13\transforms\a23e116083de88d88c5b0def2f83657f\transformed\play-services-maps-19.0.0\res
+com.example.trailquest.app-cardview-1.0.0-23 C:\Users\peter\.gradle\caches\8.13\transforms\a7806ebf07243668df39cf376f0c5c63\transformed\cardview-1.0.0\res
+com.example.trailquest.app-core-runtime-2.2.0-24 C:\Users\peter\.gradle\caches\8.13\transforms\a87dd9aa543eac754db14e1694a76c0f\transformed\core-runtime-2.2.0\res
+com.example.trailquest.app-play-services-basement-18.4.0-25 C:\Users\peter\.gradle\caches\8.13\transforms\ab5b536c6b6e5cf438f933c3469477dd\transformed\play-services-basement-18.4.0\res
+com.example.trailquest.app-lifecycle-livedata-core-2.6.2-26 C:\Users\peter\.gradle\caches\8.13\transforms\b27fb5471c2ccc209a1eacec7ad41441\transformed\lifecycle-livedata-core-2.6.2\res
+com.example.trailquest.app-play-services-base-18.5.0-27 C:\Users\peter\.gradle\caches\8.13\transforms\b4b4f28fd28e51b6b4308b36a983e450\transformed\play-services-base-18.5.0\res
+com.example.trailquest.app-constraintlayout-2.2.0-28 C:\Users\peter\.gradle\caches\8.13\transforms\c3a8d8daa2f14d1fb7591908d79e8154\transformed\constraintlayout-2.2.0\res
+com.example.trailquest.app-activity-1.9.3-29 C:\Users\peter\.gradle\caches\8.13\transforms\d61127e4175d1ee399c1bf78d018ab4f\transformed\activity-1.9.3\res
+com.example.trailquest.app-activity-ktx-1.9.3-30 C:\Users\peter\.gradle\caches\8.13\transforms\d6275525dfe7fd07d334efbd547d1478\transformed\activity-ktx-1.9.3\res
+com.example.trailquest.app-emoji2-1.3.0-31 C:\Users\peter\.gradle\caches\8.13\transforms\db396e57c3bfd79761c10b5723e74879\transformed\emoji2-1.3.0\res
+com.example.trailquest.app-material-1.12.0-32 C:\Users\peter\.gradle\caches\8.13\transforms\eb604a6f37c997fcaa2474ccf4606493\transformed\material-1.12.0\res
+com.example.trailquest.app-core-1.13.1-33 C:\Users\peter\.gradle\caches\8.13\transforms\ecb2973791fa22ffc185d9e07ff85b36\transformed\core-1.13.1\res
+com.example.trailquest.app-savedstate-ktx-1.2.1-34 C:\Users\peter\.gradle\caches\8.13\transforms\eff47b4a61dc3855a6fdd9b1f1e01ce8\transformed\savedstate-ktx-1.2.1\res
+com.example.trailquest.app-savedstate-1.2.1-35 C:\Users\peter\.gradle\caches\8.13\transforms\f0689e42fe446e431d2b70775c3ebece\transformed\savedstate-1.2.1\res
+com.example.trailquest.app-profileinstaller-1.4.0-36 C:\Users\peter\.gradle\caches\8.13\transforms\f0d3f5a01dc39cc0bcb16b7740afccd5\transformed\profileinstaller-1.4.0\res
+com.example.trailquest.app-lifecycle-viewmodel-ktx-2.6.2-37 C:\Users\peter\.gradle\caches\8.13\transforms\f3c1beeff51c8b25be8ad3e863aa7656\transformed\lifecycle-viewmodel-ktx-2.6.2\res
+com.example.trailquest.app-pngs-38 C:\Users\peter\Downloads\TrailQuest - Backup 7\app\build\generated\res\pngs\debug
+com.example.trailquest.app-resValues-39 C:\Users\peter\Downloads\TrailQuest - Backup 7\app\build\generated\res\resValues\debug
+com.example.trailquest.app-packageDebugResources-40 C:\Users\peter\Downloads\TrailQuest - Backup 7\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.trailquest.app-packageDebugResources-41 C:\Users\peter\Downloads\TrailQuest - Backup 7\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.trailquest.app-debug-42 C:\Users\peter\Downloads\TrailQuest - Backup 7\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.trailquest.app-debug-43 C:\Users\peter\Downloads\TrailQuest - Backup 7\app\src\debug\res
+com.example.trailquest.app-main-44 C:\Users\peter\Downloads\TrailQuest - Backup 7\app\src\main\res
